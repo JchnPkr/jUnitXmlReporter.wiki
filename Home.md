@@ -2,7 +2,7 @@
 
 This tool can be used to run tests on objects, collect the resulting testcases in 
 testsuites associated with theses objects and create a JUnit report file of the results,
-that Jenkins can properly display.
+that Jenkins can display porperly.
 
 ### XML report format
 
