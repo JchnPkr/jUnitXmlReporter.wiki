@@ -1,16 +1,16 @@
-**Home**
-* [overview](https://github.com/JchnPkr/jUnitXmlReporter/wiki)
+**[Home](https://github.com/JchnPkr/jUnitXmlReporter/wiki)**
+* [overview](https://github.com/JchnPkr/jUnitXmlReporter/wiki#overview)
 * [Xml report format](https://github.com/JchnPkr/jUnitXmlReporter/wiki#xml-report-format)
 
 ***
 
-**Configuration**
+**[Configuration](https://github.com/JchnPkr/jUnitXmlReporter/wiki/configuration)**
 * [logger](https://github.com/JchnPkr/jUnitXmlReporter/wiki/configuration#log4j2xml)
 * [report](https://github.com/JchnPkr/jUnitXmlReporter/wiki/configuration#reportproperties)
 
 ***
 
-**Usage**
+**[Usage](https://github.com/JchnPkr/jUnitXmlReporter/wiki/Usage)**
 * [implement the `CheckedClass` interface in your Class to test](https://github.com/JchnPkr/jUnitXmlReporter/wiki/Usage#implement-the-checkedclass-interface-in-your-class-to-test)
 * [set up a testing class](https://github.com/JchnPkr/jUnitXmlReporter/wiki/Usage#setup-a-testing-class)
 * [create an observer instance](https://github.com/JchnPkr/jUnitXmlReporter/wiki/Usage#create-a-reportobserver-instance)
@@ -20,5 +20,5 @@
 
 *** 
 
-**Development**
+**[Development](https://github.com/JchnPkr/jUnitXmlReporter/wiki/Development)**
 * [jUnit tests](https://github.com/JchnPkr/jUnitXmlReporter/wiki/Development#junit-tests)
