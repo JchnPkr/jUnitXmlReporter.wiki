@@ -88,10 +88,10 @@ Here's a default way using `ReportProperties`:
 		
     try
     {
-	reporter = new JUnitXmlReportCreator(reportProps);
-	reporter.createJUnitReport(reportObserver.getTestSuiteMap());
+        reporter = new JUnitXmlReportCreator(reportProps);
+        reporter.createJUnitReport(reportObserver.getTestSuiteMap());
     }
     catch (InvalidReportFileFormat e)
     {
-	logger.error(e.getMessage());
+        logger.error(e.getMessage());
     }
