@@ -1,11 +1,9 @@
 **JUnitXmlReporter Wiki**
-
 * [overview](https://github.com/JchnPkr/jUnitXmlReporter/wiki)
 
 ***
 
 **Usage**
-
 * [configuration](https://github.com/JchnPkr/jUnitXmlReporter/wiki/configuration)
 * [implementing tests]()
 * [running tests]()
@@ -14,5 +12,4 @@
 *** 
 
 **Development**
-
 * [jUnit tests]()
