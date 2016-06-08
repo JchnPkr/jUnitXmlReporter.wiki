@@ -74,7 +74,7 @@ Again in `main()`:
 
 `palindromeCheck.registerReportObserver(reportObserver);`
 
-If you've got more tests to cover, and therefor more testing classes,
+If you've got more tests to cover, and therefore more testing classes,
 just register them with the same observer instance, and the tests will end up in the same
 testreport later on.
 
