@@ -5,12 +5,18 @@
 
 **Usage**
 * [configuration](https://github.com/JchnPkr/jUnitXmlReporter/wiki/configuration)
-* [implement the `CheckedClass` interface in your Class to test]()
-* [set up a testing class]()
-* [create an observer instance]()
-* [register the observer with the testing class]()
-* [run the test]()
-* [create a report file]()
+
+* [implement the `CheckedClass` interface in your Class to test](https://github.com/JchnPkr/jUnitXmlReporter/wiki/Usage#implement-the-checkedclass-interface-in-your-class-to-test)
+
+* [set up a testing class](https://github.com/JchnPkr/jUnitXmlReporter/wiki/Usage#setup-a-testing-class)
+
+* [create an observer instance](https://github.com/JchnPkr/jUnitXmlReporter/wiki/Usage#create-a-reportobserver-instance)
+
+* [register the observer with the testing class](https://github.com/JchnPkr/jUnitXmlReporter/wiki/Usage#register-the-observer-with-the-testing-class)
+
+* [run the test](https://github.com/JchnPkr/jUnitXmlReporter/wiki/Usage#run-the-tests)
+
+* [create a report file](https://github.com/JchnPkr/jUnitXmlReporter/wiki/Usage#create-a-report-file)
 
 *** 
 
