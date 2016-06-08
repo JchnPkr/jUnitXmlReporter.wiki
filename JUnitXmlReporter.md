@@ -1,4 +1,4 @@
-### Welcome to the jUnitXmlReporter wiki
+### overview
 
 This tool can be used to run tests on objects, collect the resulting testcases in 
 testsuites associated with theses objects and create a JUnit report file of the results,
