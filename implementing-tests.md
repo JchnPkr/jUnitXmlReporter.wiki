@@ -1,0 +1,97 @@
+There are some classes already prepared for quick usage to get the tests up and running
+just follow this steps:
+
+* implement the `CheckedClass` interface in your Class to test
+* set up a testing class
+* create an observer instance 
+* register the observer with the testing class
+* run the test
+* create a report file
+
+### implement the `CheckedClass` interface in your Class to test
+
+This step is needed to assure your tested class can be identified by some id.
+If you can't change the classes to test, you can use the Decorator Pattern,
+and delegate anything identifying like a file name or any other identifying value
+from your class to test to the interface method `getId()`. This is the name the testsuite
+will get in the report later on. So if you have multiple tests to run on the same class,
+these testcases will be in the proper testsuite in the report.
+
+### setup a testing class
+
+For this step there is a convenience class already prepared.
+The easiest way is to extend 'AbstractReportSubjectImpl',
+declare a default constructor taking the class to run the test on and a name for the testcase,
+which will appear in the report later.
+
+Next you only need to override the abstract method 'test()' with your own
+test implementation. 
+
+Here's an example from the demo code given with this project in the package: `usageDemoClasses`
+
+	public class PalindromeChecker extends AbstractReportSubjectImpl
+	{
+		public PalindromeChecker(CheckedClass testSubject, String testName)
+		{
+			super(testSubject, testName);
+		}
+		
+		@Override
+		protected void test()
+		{
+			for(String testedString: ((SomeClassToCheck) testSubject).getSomeStringArr())
+			{
+				String reversedString = reverseString(testedString);
+				
+				if(!reversedString.equals(testedString.toLowerCase()))
+				{
+					String msg = "someString '"+testedString
+					+"' is not a palindrome";
+		
+					addTestCase(new FailureTestCase(testName, msg));
+				}
+			}
+		}
+	...
+	}
+
+### create a 'ReportObserver' instance
+
+This step should take place in the `main()`: 
+
+`ReportObserver reportObserver = new ReportObserverImpl();`
+
+Here the testcases will be collected later.
+
+### register the observer with the testing class
+
+Again in `main()`:
+
+`palindromeCheck.registerReportObserver(reportObserver);`
+
+If you've got more tests to cover, and therefor more testing classes,
+just register them with the same observer instance, and the tests will end up in the same
+testreport later on.
+
+### run the tests
+... in `main()`: 
+
+'palindromeCheck.runTest();'
+
+### create a report file
+
+Here's a default way using `ReportProperties`:
+
+`ReportProperties reportProps = new ReportProperties("./src/main/resources/report.properties");`
+
+    JUnitXmlReportCreator reporter;
+		
+    try
+    {
+	reporter = new JUnitXmlReportCreator(reportProps);
+	reporter.createJUnitReport(reportObserver.getTestSuiteMap());
+    }
+    catch (InvalidReportFileFormat e)
+    {
+	logger.error(e.getMessage());
+    }
