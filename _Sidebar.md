@@ -1,5 +1,6 @@
 **Home**
 * [overview](https://github.com/JchnPkr/jUnitXmlReporter/wiki)
+* [Xml report format](https://github.com/JchnPkr/jUnitXmlReporter/wiki#xml-report-format)
 
 ***
 
