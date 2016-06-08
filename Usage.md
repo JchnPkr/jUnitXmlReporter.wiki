@@ -3,8 +3,8 @@ of this tool in `./src/jUnitXmlReporter/Main.java` and the classes in
 `./src/usageDemoClasses`.
 
 
-There are some classes already prepared for quick usage to get the tests up and running
-just follow this steps:
+There are some classes already prepared for quick usage. To get the tests up and running
+just follow these steps:
 
 * implement the `CheckedClass` interface in your Class to test
 * set up a testing class
