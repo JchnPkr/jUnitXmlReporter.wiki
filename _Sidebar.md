@@ -3,8 +3,13 @@
 
 ***
 
+**Configuration**
+* [logger](https://github.com/JchnPkr/jUnitXmlReporter/wiki/configuration#log4j2xml)
+* [report](https://github.com/JchnPkr/jUnitXmlReporter/wiki/configuration#reportproperties)
+
+***
+
 **Usage**
-* [configuration](https://github.com/JchnPkr/jUnitXmlReporter/wiki/configuration)
 * [implement the `CheckedClass` interface in your Class to test](https://github.com/JchnPkr/jUnitXmlReporter/wiki/Usage#implement-the-checkedclass-interface-in-your-class-to-test)
 * [set up a testing class](https://github.com/JchnPkr/jUnitXmlReporter/wiki/Usage#setup-a-testing-class)
 * [create an observer instance](https://github.com/JchnPkr/jUnitXmlReporter/wiki/Usage#create-a-reportobserver-instance)
