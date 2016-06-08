@@ -1,5 +1,5 @@
-**JUnitXmlReporter Wiki**
-* [Home](https://github.com/JchnPkr/jUnitXmlReporter/wiki)
+**Home**
+* [overview](https://github.com/JchnPkr/jUnitXmlReporter/wiki)
 
 ***
 
