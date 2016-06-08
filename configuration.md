@@ -1,6 +1,3 @@
-# Configuration
-
-
 There are two configuration files in ./src/main/resources
 
 * log configuration file: log4j2.xml
