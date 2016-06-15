@@ -6,16 +6,16 @@ of this tool in `./src/jUnitXmlReporter/Main.java` and the classes in
 There are some classes already prepared for quick usage. To get the tests up and running
 just follow these steps:
 
-* implement the `CheckedClass` interface in your Class to test
+* implement the `ReportedClass` interface in your class to test
 * set up a testing class
 * create an observer instance 
 * register the observer with the testing class
 * run the test
 * create a report file
 
-### implement the `CheckedClass` interface in your Class to test
+### implement the `ReportedClass` interface in your class to test
 
-This step is needed to assure your tested class can be identified by some id.
+This step is necessary to assure your tested class can be identified by some id.
 If you can't change the classes to test, you can use the Decorator Pattern,
 and delegate anything identifying like a file name or any other identifying value
 from your class to test to the interface method `getId()`. This is the name the testsuite
@@ -25,7 +25,7 @@ these testcases will be in the proper testsuite in the report.
 ### setup a testing class
 
 For this step there is a convenience class already prepared.
-The easiest way is to extend 'AbstractReportSubjectImpl',
+The easiest way is to extend 'DefaultReportSubject',
 declare a default constructor taking the class to run the test on and a name for the testcase,
 which will appear in the report later.
 
@@ -34,7 +34,7 @@ test implementation.
 
 Here's an example from the demo code given with this project in the package: `usageDemoClasses`
 
-	public class PalindromeChecker extends AbstractReportSubjectImpl
+	public class PalindromeChecker extends DefaultReportSubject
 	{
 		public PalindromeChecker(CheckedClass testSubject, String testName)
 		{
@@ -64,7 +64,7 @@ Here's an example from the demo code given with this project in the package: `us
 
 This step should take place in the `main()`: 
 
-`ReportObserver reportObserver = new ReportObserverImpl();`
+`ReportObserver reportObserver = new DefaultReportObserver();`
 
 Here the testcases will be collected later.
 
