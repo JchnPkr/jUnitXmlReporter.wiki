@@ -11,7 +11,7 @@
 ***
 
 **[Usage](https://github.com/JchnPkr/jUnitXmlReporter/wiki/Usage)**
-* [implement the `ReportedClass` interface in your class to test](https://github.com/JchnPkr/jUnitXmlReporter/wiki/Usage#implement-the-reportedclass-interface-in-your-class-to-test)
+* [prepare a class to test](https://github.com/JchnPkr/jUnitXmlReporter/wiki/Usage#prepare-a-class-to-test)
 * [set up a testing class](https://github.com/JchnPkr/jUnitXmlReporter/wiki/Usage#setup-a-testing-class)
 * [create an observer instance](https://github.com/JchnPkr/jUnitXmlReporter/wiki/Usage#create-an-observer-instance)
 * [register the observer with the testing class](https://github.com/JchnPkr/jUnitXmlReporter/wiki/Usage#register-the-observer-with-the-testing-class)
