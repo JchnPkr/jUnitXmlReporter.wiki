@@ -59,14 +59,15 @@ Here's an example from the demo code given with this project in the package: `us
 					String msg = "someString '"+testedString
 					+"' is not a palindrome";
 		
-					addTestCase(new FailureTestCase(testName, msg));
+					addTestCase(new FailureTestCase(msg));
 				}
 			}
 		}
 	...
 	}
 
-Use the `addTestCase(...)` method to add a testcase of choice to the suite. 
+In case the test fails, use the `addTestCase(...)` method to add a testcase of choice to the suite. 
+The testcase name will be set automatically.
 
 ### create an observer instance
 
