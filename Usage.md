@@ -6,17 +6,19 @@ of this tool in `./src/jUnitXmlReporter/Main.java` and the classes in
 There are some classes already prepared for quick usage. To get the tests up and running
 just follow these steps:
 
-* implement the `ReportedClass` interface in your class to test
+* prepare a class to test
 * set up a testing class
 * create an observer instance 
 * register the observer with the testing class
 * run the test
 * create a report file
 
-### implement the `ReportedClass` interface in your class to test
+### prepare a class to test
 
-This step is necessary to assure your tested class can be identified by some id.
-If you can't change the classes to test, you can use the Decorator Pattern,
+If you choose to use the provided default implementations of the observer and subject classes, 
+implement the `ReportedClass` interface in the class to be tested. This step is necessary to assure your 
+tested class can be identified by some id. 
+If you can't change the class to test, you can use the Decorator Pattern,
 and delegate anything identifying like a file name or any other identifying value
 from your class to test to the interface method `getId()`. This is the name the testsuite
 will get in the report later on. So if you have multiple tests to run on the same class,
