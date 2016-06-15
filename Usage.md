@@ -38,7 +38,7 @@ Here's an example from the demo code given with this project in the package: `us
 
 	public class PalindromeChecker extends DefaultReportSubject
 	{
-		public PalindromeChecker(CheckedClass testSubject, String testName)
+		public PalindromeChecker(ReportedClass testSubject, String testName)
 		{
 			super(testSubject, testName);
 		}
