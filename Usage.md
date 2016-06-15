@@ -30,10 +30,10 @@ these testcases will be in the proper testsuite in the report.
 
 ### setup a testing class
 
-For this step there is a convenience class already prepared.
 The easiest way is to extend `DefaultReportSubject`,
 declare a default constructor taking the class to run the test on and a name for the testcase,
-which will appear in the report later.
+which will appear in the report later. The testsuite the testcases will be added to for the specific 
+object will be created automatically by the object's id mentioned in the capter above. 
 
 Next you only need to override the abstract method 'test()' with your own
 test implementation. 
@@ -65,6 +65,8 @@ Here's an example from the demo code given with this project in the package: `us
 		}
 	...
 	}
+
+Use the `addTestCase(...)` method to add a testcase of choice to the suite. 
 
 ### create an observer instance
 
