@@ -2,6 +2,10 @@ This page provides a quick overview. For complete details look at the demo
 of this tool in `./src/jUnitXmlReporter/Main.java` and the classes in
 `./src/usageDemoClasses`.
 
+The general approach of this tool is to generate report messages in the classes performing
+the tests (the subjects) and collect them in a separate class (the observer) upon notification. 
+When creating the final report file, the appropriate XML tags from these test results will be
+created and written in the report.
 
 There are some classes already prepared for quick usage. To get the tests up and running
 just follow these steps:
