@@ -11,7 +11,7 @@ that Jenkins can display properly.
 ### XML report format
 
 Here's an example for two testcases, run on a collection of values in two objects of the same class.
-By using the default report observer implementation `ReportObserverImpl` the general format of this report will be:
+By using the default report observer implementation `DefaultReportObserver` the general format of this report will be:
 
     <?xml version="1.0" encoding="UTF-8"?>
 	  <testsuites xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://svn.jenkins-ci.org/trunk/	hudson/dtkit/dtkit-format/dtkit-junit-model/src/main/resources/com/thalesgroup/dtkit/junit/model/xsd/junit-4.xsd" name="YourApplicationName">
