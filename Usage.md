@@ -60,7 +60,7 @@ Here's an example from the demo code given with this project in the package: `us
 	...
 	}
 
-### create a 'ReportObserver' instance
+### create an observer instance
 
 This step should take place in the `main()`: 
 
