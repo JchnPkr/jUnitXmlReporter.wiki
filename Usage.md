@@ -27,7 +27,7 @@ these testcases will be in the proper testsuite in the report.
 ### setup a testing class
 
 For this step there is a convenience class already prepared.
-The easiest way is to extend 'DefaultReportSubject',
+The easiest way is to extend `DefaultReportSubject`,
 declare a default constructor taking the class to run the test on and a name for the testcase,
 which will appear in the report later.
 
