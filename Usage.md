@@ -79,7 +79,7 @@ Here the testcases will be collected later.
 
 ### register the observer with the testing class
 
-Again in `main()`:
+Again in `main()` :
 
 `palindromeCheck.registerReportObserver(reportObserver);`
 
@@ -88,9 +88,9 @@ just register them with the same observer instance, and the tests will end up in
 testreport later on.
 
 ### run the tests
-... in `main()`: 
+... in `main()` : 
 
-'palindromeCheck.runTest();'
+`palindromeCheck.runTest();`
 
 ### create a report file
 
